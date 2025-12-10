@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+issueTrackerURL="http://my.issue.tracker/"
+
+[[mods]]
+modId="fabric_bridge"
+version="0.0.1"
+displayName="Fabric Bridge"
+displayURL="http://my.site/"
+logoFile="logo.png"
+credits="Me"
+authors="You"
+description='''
+A translation layer to run Fabric mods on NeoForge 1.21.4.
+'''
+[[dependencies.fabric_bridge]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.4,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.fabric_bridge]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.4]"
+    ordering="NONE"
+    side="BOTH"
